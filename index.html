@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TimeTasker Privacy Policy</title>
+    <title>Aisle Do It Privacy Policy</title>
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
@@ -36,16 +36,17 @@
     </style>
 </head>
 <body>
-    <h1>TimeTasker Privacy Policy</h1>
-    <p class="last-updated">Last Updated: June 16, 2026</p>
+    <h1>Aisle Do It Privacy Policy</h1>
+    <p class="last-updated">Last Updated: October 6, 2026</p>
 
     <h2>Introduction</h2>
-    <p>TimeTasker ("we," "our," or "the app") is committed to protecting your privacy. This Privacy Policy explains how TimeTasker handles your information.</p>
+    <p>Aisle Do It ("we," "our," or "the app") is committed to protecting your privacy. This Privacy Policy explains how Aisle Do It handles your information. (Aisle Do It was previously known as TimeTasker.)</p>
 
     <h2>Data Collection and Storage</h2>
-    <p>TimeTasker stores data both locally on your device and in iCloud via Apple's CloudKit framework, including:</p>
+    <p>Aisle Do It stores data both locally on your device and in iCloud via Apple's CloudKit framework, including:</p>
     <ul>
         <li>Tasks and subtasks you create</li>
+        <li>Grocery lists and grocery items</li>
         <li>Time tracking data and active timers</li>
         <li>Task completion history and statistics</li>
         <li>User preferences and settings</li>
@@ -54,17 +55,35 @@
     </ul>
     <p>iCloud sync allows your data to stay up to date across all your Apple devices signed in with the same Apple ID. Your data is stored in your personal iCloud account and is governed by Apple's iCloud and CloudKit privacy policies. We do not have access to your iCloud data.</p>
 
+    <h2>List Sharing</h2>
+    <p>You can share a list with other people — for example, by sending them a link through iMessage. When you share a list, the people you invite can view its contents (and edit it, if you give them permission).</p>
+    <ul>
+        <li><strong>Your choice:</strong> Only the lists you explicitly share are visible to anyone else. Everything else stays private to you.</li>
+        <li><strong>Powered by Apple:</strong> Sharing works through Apple's CloudKit sharing. Shared lists are stored by Apple and are governed by Apple's privacy policy. We do not have access to your shared lists.</li>
+        <li><strong>Stop sharing anytime:</strong> You can stop sharing a list from within the app, which removes other people's access to it.</li>
+    </ul>
+
+    <h2>Muse Sync (Optional)</h2>
+    <p>Aisle Do It offers an optional feature called Muse Sync, which lets an AI assistant read your lists and keep them updated — for example, checking off tasks or adding groceries when you ask in chat. <strong>Muse Sync is off by default.</strong> Nothing in this section applies unless you explicitly enable it.</p>
+    <ul>
+        <li><strong>Opt-in only:</strong> No data leaves your device until you tap <strong>Settings → Connect to Muse</strong>.</li>
+        <li><strong>What is synced:</strong> When enabled, the app uploads a copy of your task lists and grocery lists — including task titles, notes, priorities, due dates, and grocery items — to our sync server, hosted on Cloudflare (Workers + D1).</li>
+        <li><strong>How it works:</strong> The app re-uploads only when something changes, so the server copy stays current. Your assistant reads that copy and can queue updates (completing tasks, adding groceries), which the app applies the next time it syncs.</li>
+        <li><strong>Access key:</strong> Connecting creates a random, per-user access key stored securely in your iPhone's Keychain. The key identifies only your lists — it is not linked to your name, email, or Apple ID, and there is no account or sign-up.</li>
+        <li><strong>Disconnect anytime:</strong> Tapping <strong>Disconnect</strong> revokes the key immediately — it stops working everywhere. If you also want the server-side copy of your lists deleted, contact us at the email below and we will delete it.</li>
+    </ul>
+
     <h2>Home Screen Widgets</h2>
-    <p>TimeTasker offers Home Screen widgets that display your task information. Widget data is read from your local device storage and is not transmitted elsewhere. Widgets are a Premium feature.</p>
+    <p>Aisle Do It offers Home Screen widgets that display your task information. Widget data is read from your local device storage and is not transmitted elsewhere. Widgets are a Premium feature.</p>
 
     <h2>In-App Purchases</h2>
-    <p>TimeTasker offers a Premium upgrade as an in-app purchase. Payment transactions are processed securely by Apple through the App Store. We do not have access to your payment information. Apple's privacy policy governs how your payment data is handled.</p>
+    <p>Aisle Do It offers a Premium upgrade as an in-app purchase. Payment transactions are processed securely by Apple through the App Store. We do not have access to your payment information. Apple's privacy policy governs how your payment data is handled.</p>
 
     <h2>Export and Import Features</h2>
-    <p>TimeTasker allows you to export your task data to files for backup purposes and import data from files. These operations are entirely local to your device. We do not access, store, or transmit exported data.</p>
+    <p>Aisle Do It allows you to export your task data to files for backup purposes and import data from files. These operations are entirely local to your device. We do not access, store, or transmit exported data.</p>
 
     <h2>Data We Do NOT Collect</h2>
-    <p>TimeTasker does not collect:</p>
+    <p>Except for the optional Muse Sync described above, Aisle Do It does not collect:</p>
     <ul>
         <li>Personal identification information</li>
         <li>Location data</li>
@@ -74,26 +93,28 @@
     </ul>
 
     <h2>Third-Party Services</h2>
-    <p>TimeTasker uses the following Apple frameworks:</p>
+    <p>Aisle Do It uses the following services:</p>
     <ul>
         <li><strong>CloudKit</strong> — for iCloud sync across your devices. Apple's Privacy Policy governs this data.</li>
         <li><strong>StoreKit</strong> — for in-app purchases. Apple's Privacy Policy governs payment information.</li>
+        <li><strong>Cloudflare (Workers + D1)</strong> — only if you enable Muse Sync: hosts the sync server that stores a copy of your lists so your assistant can read them. Cloudflare's Privacy Policy governs data processed on their infrastructure.</li>
     </ul>
     <p>We do not integrate any third-party analytics, advertising, or tracking services.</p>
 
     <h2>Data Security</h2>
-    <p>Your data is protected by your device security features (passcode, Face ID, Touch ID) and by Apple's iCloud security infrastructure. We recommend keeping your device and iCloud account secure and up to date.</p>
+    <p>Your data is protected by your device security features (passcode, Face ID, Touch ID) and by Apple's iCloud security infrastructure. Connections to the Muse Sync server use HTTPS, and Muse Sync access keys are random 256-bit tokens stored in the iOS Keychain, never in plain text. We recommend keeping your device and iCloud account secure and up to date.</p>
 
     <h2>Data Deletion</h2>
     <p>You have control over your data:</p>
     <ul>
         <li>Delete individual tasks within the app</li>
-        <li>Delete the TimeTasker app from your device, which removes all locally stored data</li>
+        <li>Delete the Aisle Do It app from your device, which removes all locally stored data</li>
         <li>To remove iCloud data, you can manage your iCloud storage in your device Settings</li>
+        <li>If you enabled Muse Sync, tap <strong>Disconnect</strong> in the app to revoke access immediately. To also delete the server-side copy of your lists, email us at mdivitto@gmail.com and we will delete it.</li>
     </ul>
 
     <h2>Children's Privacy</h2>
-    <p>TimeTasker does not knowingly collect information from children under 13. The app is designed for general audiences and does not target children specifically.</p>
+    <p>Aisle Do It does not knowingly collect information from children under 13. The app is designed for general audiences and does not target children specifically.</p>
 
     <h2>Changes to This Privacy Policy</h2>
     <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last Updated" date. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
@@ -114,6 +135,6 @@
     </div>
 
     <hr style="margin-top: 40px; border: none; border-top: 1px solid #ddd;">
-    <p style="text-align: center; color: #666; font-size: 14px;">© 2026 TimeTasker. All rights reserved.</p>
+    <p style="text-align: center; color: #666; font-size: 14px;">© 2026 Aisle Do It. All rights reserved.</p>
 </body>
 </html>
